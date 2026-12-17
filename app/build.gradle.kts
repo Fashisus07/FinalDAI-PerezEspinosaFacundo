@@ -3,6 +3,14 @@ plugins {
     id("org.jetbrains.kotlin.android")
     id("org.jetbrains.kotlin.kapt")
 }
+
+// OneDrive puede bloquear los directorios temporales que D8 intenta reemplazar.
+// Cada copia del proyecto tiene su propia salida fuera de la carpeta sincronizada.
+if (File.separatorChar == '\\' && rootDir.toPath().any { it.toString().equals("OneDrive", ignoreCase = true) }) {
+    val checkout = rootDir.absolutePath.hashCode().toUInt().toString(16)
+    layout.buildDirectory.set(gradle.gradleUserHomeDir.resolve("robot-monitor/$checkout/app"))
+}
+
 android {
     namespace = "ar.edu.dai.robotmonitor"
     compileSdk = 34
@@ -10,9 +18,11 @@ android {
         applicationId = "ar.edu.dai.robotmonitor"
         minSdk = 26
         targetSdk = 34
-        versionCode = 1
-        versionName = "1.0-base"
+        versionCode = 2
+        versionName = "1.0"
+        testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
+    sourceSets.getByName("androidTest").assets.srcDir(rootProject.file("escenarios"))
     buildTypes {
         debug { isMinifyEnabled = false }
         release {
@@ -29,6 +39,11 @@ android {
     kotlinOptions { jvmTarget = "17" }
 }
 dependencies {
+    testImplementation("junit:junit:4.13.2")
+    androidTestImplementation(platform("androidx.compose:compose-bom:2024.06.00"))
+    androidTestImplementation("androidx.compose.ui:ui-test-junit4")
+    androidTestImplementation("androidx.test:runner:1.7.0")
+    androidTestImplementation("androidx.test.espresso:espresso-core:3.7.0")
     implementation(platform("androidx.compose:compose-bom:2024.06.00"))
     implementation("androidx.activity:activity-compose:1.9.0")
     implementation("androidx.compose.material3:material3")

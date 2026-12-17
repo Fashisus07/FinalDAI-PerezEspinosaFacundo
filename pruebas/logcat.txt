@@ -1,0 +1,76 @@
+12-17 19:37:58.374  8696  8715 I TestRunner: started: rollbackDeRoomSiFallaLaSegundaInsercion(ar.edu.dai.robotmonitor.MonitorEmulatorTest)
+12-17 19:38:03.706  8696  8715 I MonitorTest: threshold
+12-17 19:38:04.782  8696  8723 I RobotMock: GET /robots #1 mode=THRESHOLD
+12-17 19:38:06.183  8696  8715 I MonitorTest: low_battery
+12-17 19:38:06.190  8696  8723 I RobotMock: GET /robots #2 mode=LOW_BATTERY
+12-17 19:38:07.399  8696  8715 I TestRunner: finished: rollbackDeRoomSiFallaLaSegundaInsercion(ar.edu.dai.robotmonitor.MonitorEmulatorTest)
+12-17 19:38:07.436  8696  8715 I TestRunner: started: vencimientoEnVivoYConfiguracionInvalida(ar.edu.dai.robotmonitor.MonitorEmulatorTest)
+12-17 19:38:07.734  8696  8715 I MonitorTest: normal
+12-17 19:38:16.071  8696  8760 I RobotMock: GET /robots #1 mode=NORMAL
+12-17 19:38:24.911  8696  8715 I MonitorTest: custom
+12-17 19:38:25.918  8696  8760 I RobotMock: GET /robots #2 mode=CUSTOM
+12-17 19:38:34.396  8696  8715 I TestRunner: finished: vencimientoEnVivoYConfiguracionInvalida(ar.edu.dai.robotmonitor.MonitorEmulatorTest)
+12-17 19:38:34.452  8696  8715 I TestRunner: started: filtroBusquedaRotacionYRecomposicion(ar.edu.dai.robotmonitor.MonitorEmulatorTest)
+12-17 19:38:34.586  8696  8715 I MonitorTest: normal
+12-17 19:38:35.764  8696  8760 I RobotMock: GET /robots #4 mode=NORMAL
+12-17 19:38:46.294  8696  8715 I MonitorTest: low_battery
+12-17 19:38:46.342  8696  8760 I RobotMock: GET /robots #5 mode=LOW_BATTERY
+12-17 19:38:47.886  8696  8715 I MonitorTest: recovered
+12-17 19:38:47.998  8696  8760 I RobotMock: GET /robots #6 mode=RECOVERED
+12-17 19:38:49.363  8696  8715 I MonitorTest: threshold
+12-17 19:38:49.402  8696  8760 I RobotMock: GET /robots #7 mode=THRESHOLD
+12-17 19:38:51.494  8696  8760 I RobotMock: POST /robots/R02/operations #1 mode=ACCEPTED
+12-17 19:38:56.789  8696  8715 I TestRunner: finished: filtroBusquedaRotacionYRecomposicion(ar.edu.dai.robotmonitor.MonitorEmulatorTest)
+12-17 19:38:56.811  8696  8715 I TestRunner: started: cargaYPublicacionDelResultadoDeRoom(ar.edu.dai.robotmonitor.MonitorEmulatorTest)
+12-17 19:38:57.225  8696  8715 I MonitorTest: normal
+12-17 19:38:58.064  8696  8760 I RobotMock: GET /robots #8 mode=NORMAL
+12-17 19:38:59.830  8696  8715 I MonitorTest: empty
+12-17 19:38:59.872  8696  8760 I RobotMock: GET /robots #9 mode=EMPTY
+12-17 19:39:00.624  8696  8715 I MonitorTest: normal
+12-17 19:39:00.918  8696  8760 I RobotMock: GET /robots #10 mode=NORMAL
+12-17 19:39:02.067  8696  8715 I MonitorTest: [(SUCCESS, 3), (LOADING, 3), (LOADING, 3), (LOADING, 0), (SUCCESS, 0), (LOADING, 0), (LOADING, 0), (SUCCESS, 3)]
+12-17 19:39:04.010  8696  8715 I TestRunner: finished: cargaYPublicacionDelResultadoDeRoom(ar.edu.dai.robotmonitor.MonitorEmulatorTest)
+12-17 19:39:04.037  8696  8715 I TestRunner: started: solicitudesPorIdSinDuplicar(ar.edu.dai.robotmonitor.MonitorEmulatorTest)
+12-17 19:39:04.254  8696  8715 I MonitorTest: threshold
+12-17 19:39:04.931  8696  8760 I RobotMock: GET /robots #11 mode=THRESHOLD
+12-17 19:39:06.615  8696  8760 I RobotMock: POST /robots/R01/operations #2 mode=ACCEPTED
+12-17 19:39:06.974  8696  8901 I RobotMock: POST /robots/R02/operations #3 mode=ACCEPTED
+12-17 19:39:13.686  8696  8715 I TestRunner: finished: solicitudesPorIdSinDuplicar(ar.edu.dai.robotmonitor.MonitorEmulatorTest)
+12-17 19:39:13.719  8696  8715 I TestRunner: started: bloqueosEnPantallaYEnAccion(ar.edu.dai.robotmonitor.MonitorEmulatorTest)
+12-17 19:39:14.064  8696  8715 I MonitorTest: working
+12-17 19:39:14.707  8696  8901 I RobotMock: GET /robots #12 mode=WORKING
+12-17 19:39:17.392  8696  8715 I MonitorTest: stale
+12-17 19:39:18.143  8696  8901 I RobotMock: GET /robots #13 mode=STALE
+12-17 19:39:21.602  8696  8715 I TestRunner: finished: bloqueosEnPantallaYEnAccion(ar.edu.dai.robotmonitor.MonitorEmulatorTest)
+12-17 19:39:21.671  8696  8715 I TestRunner: started: directorioIndependiente(ar.edu.dai.robotmonitor.MonitorEmulatorTest)
+12-17 19:39:21.983  8696  8715 I MonitorTest: operator_mock
+12-17 19:39:22.691  8696  8901 I RobotMock: GET /robots #14 mode=NORMAL
+12-17 19:39:25.339  8696  8715 I MonitorTest: normal
+12-17 19:39:26.801  8696  8715 I MonitorTest: Loaded(info=OperatorInfo(origin=HTTPS público, name=Leanne Graham, username=Bret))
+12-17 19:39:29.475  8696  8715 I TestRunner: finished: directorioIndependiente(ar.edu.dai.robotmonitor.MonitorEmulatorTest)
+12-17 19:39:29.502  8696  8715 I TestRunner: started: vacioErroresYReemplazo(ar.edu.dai.robotmonitor.MonitorEmulatorTest)
+12-17 19:39:29.775  8696  8715 I MonitorTest: custom
+12-17 19:39:30.419  8696  8901 I RobotMock: GET /robots #15 mode=CUSTOM
+12-17 19:39:32.279  8696  8715 I MonitorTest: http_error
+12-17 19:39:32.307  8696  8901 I RobotMock: GET /robots #16 mode=HTTP_ERROR
+12-17 19:39:33.613  8696  8715 I MonitorTest: timeout
+12-17 19:39:33.754  8696  8901 I RobotMock: GET /robots #17 mode=TIMEOUT
+12-17 19:39:35.066  8696  8715 I MonitorTest: empty
+12-17 19:39:35.101  8696  8901 I RobotMock: GET /robots #18 mode=EMPTY
+12-17 19:39:36.451  8696  8715 I MonitorTest: timeout
+12-17 19:39:36.482  8696  8901 I RobotMock: GET /robots #19 mode=TIMEOUT
+12-17 19:39:37.639  8696  8715 I MonitorTest: http_error
+12-17 19:39:37.668  8696  8901 I RobotMock: GET /robots #20 mode=HTTP_ERROR
+12-17 19:39:38.899  8696  8715 I MonitorTest: normal
+12-17 19:39:39.028  8696  8901 I RobotMock: GET /robots #21 mode=NORMAL
+12-17 19:39:41.903  8696  8715 I TestRunner: finished: vacioErroresYReemplazo(ar.edu.dai.robotmonitor.MonitorEmulatorTest)
+12-17 19:39:41.953  8696  8715 I TestRunner: started: rechazoTimeoutSegundoPlanoYRecuperacion(ar.edu.dai.robotmonitor.MonitorEmulatorTest)
+12-17 19:39:42.196  8696  8715 I MonitorTest: operation_rejected
+12-17 19:39:43.024  8696  8901 I RobotMock: GET /robots #22 mode=NORMAL
+12-17 19:39:44.401  8696  8901 I RobotMock: POST /robots/R01/operations #4 mode=REJECTED
+12-17 19:39:46.833  8696  8715 I MonitorTest: operation_timeout
+12-17 19:39:46.855  8696  8901 I RobotMock: GET /robots #23 mode=NORMAL
+12-17 19:39:47.927  8696  8901 I RobotMock: POST /robots/R01/operations #5 mode=TIMEOUT
+12-17 19:39:54.298  8696  8715 I MonitorTest: normal
+12-17 19:39:54.615  8696  8901 I RobotMock: GET /robots #24 mode=NORMAL
+12-17 19:39:57.637  8696  8715 I TestRunner: finished: rechazoTimeoutSegundoPlanoYRecuperacion(ar.edu.dai.robotmonitor.MonitorEmulatorTest)

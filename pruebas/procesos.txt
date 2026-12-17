@@ -1,0 +1,21 @@
+Configuracion instalada. Pulsar Actualizar o Consultar operador.
+ROBOT OPERATIONS | Monitor de flota | Consultar operador | Último éxito · 17/12 19:40:50 | Buscar por nombre o ID | Todos | Críticos | Actualizar flota | Mostrando 3 de 3 robots | R01 · Atlas | Recepción · Telemetría de hace 15 s | IDLE · Batería 65 % | Solicitar operación | R02 · Nexo | Pasillo · Telemetría de hace 15 s | IDLE · Batería 20 % | Solicitar operación | R03 · Orion | CRÍTICO | Depósito · Telemetría de hace 15 s | ERROR · Batería 80 % | Solicitar operación | Se requiere estado IDLE.
+Configuracion instalada. Pulsar Actualizar o Consultar operador.
+ROBOT OPERATIONS | Monitor de flota | Consultar operador | Último éxito · 17/12 19:40:50 | Buscar por nombre o ID | Todos | Críticos | Actualizar flota | Mostrando 3 de 3 robots | R01 · Atlas | Recepción · Telemetría de hace 21 s | IDLE · Batería 65 % | Solicitar operación | Resultado desconocido. Tiempo de espera agotado. Verificá el estado antes de volver a solicitar. | R02 · Nexo | Pasillo · Telemetría de hace 21 s | IDLE · Batería 20 % | Solicitar operación | R03 · Orion | CRÍTICO | Depósito · Telemetría de hace 22 s | ERROR · Batería 80 % | Solicitar operación
+Configuracion instalada. Pulsar Actualizar o Consultar operador.
+ROBOT OPERATIONS | Monitor de flota | Consultar operador | Último éxito · 17/12 19:40:50 | Buscar por nombre o ID | Todos | Críticos | Actualizar flota | Falló la consulta. Mostrando datos guardados. | Error HTTP 503 | R01 · Atlas | Recepción · Telemetría de hace 51 s | IDLE · Batería 65 % | Solicitar operación | Telemetría vencida. Actualizá la flota. | R02 · Nexo | Pasillo · Telemetría de hace 51 s | IDLE · Batería 20 % | Solicitar operación | Telemetría vencida. Actualizá la flota. | R03 · Orion | CRÍTICO | Depósito · Telemetría de hace 51 s | ERROR · Batería 80 %
+12-17 19:41:19.807  9264  9322 I RobotMock: GET /robots #1 mode=HTTP_ERROR
+OK Room tras HTTP 503 y sin reenvío del resultado desconocido. PID 9089 -> 9264
+Configuracion instalada. Pulsar Actualizar o Consultar operador.
+ROBOT OPERATIONS | Monitor de flota | Consultar operador | Último éxito · 17/12 19:41:58 | Buscar por nombre o ID | Todos | Críticos | Actualizar flota | Mostrando 3 de 3 robots | R01 · Atlas | Recepción · Telemetría de hace 12 s | IDLE · Batería 65 % | Solicitar operación | R02 · Nexo | CRÍTICO | Pasillo · Telemetría de hace 12 s | IDLE · Batería 15 % | Solicitar operación | Batería insuficiente. Mínimo 20 %. | R03 · Orion | CRÍTICO | Depósito · Telemetría de hace 12 s | ERROR · Batería 80 % | Solicitar operación | Se requiere estado IDLE.
+12-17 19:41:49.692  9399  9448 I RobotMock: GET /robots #1 mode=NORMAL
+12-17 19:42:03.250  9399  9448 I RobotMock: POST /robots/R01/operations #1 mode=TIMEOUT
+Configuracion instalada. Pulsar Actualizar o Consultar operador.
+ROBOT OPERATIONS | Monitor de flota | Consultar operador | Último éxito · 17/12 19:41:58 | Buscar por nombre o ID | Todos | Críticos | Actualizar flota | Falló la consulta. Mostrando datos guardados. | Tiempo de espera agotado | R01 · Atlas | Recepción · Telemetría de hace 42 s | IDLE · Batería 65 % | Solicitar operación | Telemetría vencida. Actualizá la flota. | R02 · Nexo | CRÍTICO | Pasillo · Telemetría de hace 42 s | IDLE · Batería 15 % | Solicitar operación | Batería insuficiente. Mínimo 20 %. | R03 · Orion | CRÍTICO | Depósito · Telemetría de hace 42 s | ERROR · Batería 80 %
+12-17 19:42:19.598  9532  9580 I RobotMock: GET /robots #1 mode=TIMEOUT
+OK Room tras timeout y sin reenvío. PID 9399 -> 9532
+Configuracion instalada. Pulsar Actualizar o Consultar operador.
+ROBOT OPERATIONS | Monitor de flota | Consultar operador | Último éxito · 17/12 19:42:57 | Buscar por nombre o ID | Todos | Críticos | Actualizar flota | Flota vacía confirmada.
+Configuracion instalada. Pulsar Actualizar o Consultar operador.
+ROBOT OPERATIONS | Monitor de flota | Consultar operador | Último éxito · 17/12 19:42:57 | Buscar por nombre o ID | Todos | Críticos | Actualizar flota | Falló la consulta. Última flota confirmada vacía. | Error HTTP 503
+OK flota vacía y hora conservadas tras reinicio y HTTP 503. PID 9657 -> 9781

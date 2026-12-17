@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ar.edu.dai.robotmonitor.MonitorTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-17T22:37:41" time="0.051">
+  <properties/>
+  <testcase name="criticalFilterTracksSnapshots" classname="ar.edu.dai.robotmonitor.MonitorTest" time="0.038"/>
+  <testcase name="exactBoundaries" classname="ar.edu.dai.robotmonitor.MonitorTest" time="0.005"/>
+  <testcase name="searchAndFailure" classname="ar.edu.dai.robotmonitor.MonitorTest" time="0.007"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

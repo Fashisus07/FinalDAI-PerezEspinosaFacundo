@@ -1,28 +1,21 @@
-# Robot Operations Monitor — Base del examen final DAI
+# Robot Operations Monitor
 
-Proyecto adaptado de **Jornadas** (`android.zip`) con el mismo Gradle Wrapper, AGP, Kotlin, compilador Compose, SDK y conjunto de dependencias. Se reemplazó el caso de jornadas por supervisión de robots y se cambió el identificador de aplicación para no sobrescribir Jornadas en el dispositivo. Se configuró Release con minificación para mantener la concordancia con la defensa escrita.
+Final práctico de Desarrollo de Aplicaciones I. Aplicación Android para consultar una flota, identificar robots críticos y solicitar operaciones simuladas. El proyecto utiliza Kotlin, Jetpack Compose, MVVM, Retrofit y Room.
 
 ## Abrir y ejecutar
 
-1. Descomprimir en una carpeta nueva y abrir esta carpeta (`RobotOperationsMonitor`) en Android Studio.
-2. Seleccionar JDK 17 en Gradle JDK. Android SDK 34 debe estar instalado.
-3. Sincronizar Gradle y ejecutar `app` en el emulador/dispositivo. El Wrapper ya está incluido; no ejecutar scripts de instalación ni actualizar versiones.
+1. Extraer el ZIP y abrir la carpeta que contiene `settings.gradle.kts` en Android Studio.
+2. Usar el Gradle Wrapper incluido y un JDK compatible con Gradle 8.7 y AGP 8.5.2. El proyecto compila para Java 17 con Android SDK 34. Se verificó localmente con JBR 21. Kotlin 1.9.24, Compose Compiler 1.5.14 y Room 2.6.1.
+3. Sincronizar Gradle y ejecutar `app` en un dispositivo o emulador Android API 26 o superior. Para la primera sincronización se necesita acceso a las dependencias si no están en la caché.
+4. La primera consulta es automática. Con la configuración inicial se muestran Atlas, Nexo y Orion. Elegir **Críticos** para ver Nexo y Orion. Volver a **Todos** y tocar **Actualizar flota** antes de solicitar una operación si la telemetría venció.
 
+En Windows con el proyecto dentro de OneDrive, la salida de compilación se dirige a `<GRADLE_USER_HOME>/robot-monitor/<id>/app` para evitar bloqueos de los DEX. Fuera de OneDrive se usa `app/build`. No se requieren rutas específicas de una computadora.
 
-| Componente | Versión conservada de Jornadas |
-|---|---|
-| Gradle | 8.7 |
-| AGP | 8.5.2 |
-| Kotlin y kapt | 1.9.24 |
-| Compose Compiler | 1.5.14 |
-| Compose BOM | 2024.06.00 |
-| Lifecycle | 2.8.3 |
-| Room | 2.6.1 |
-| Retrofit y converter-gson | 2.11.0 |
-| compileSdk / targetSdk | 34 / 34 |
-| minSdk / JDK | 26 / 17 |
+## Recorrido del proyecto
 
-No se agregaron dependencias directas nuevas. OkHttp y Gson se utilizan a través de las dependencias transitivas ya presentes en Jornadas. Para el ViewModel se puede usar `by viewModels()` de Activity, como en el proyecto anterior.
+- [Consigna original](CONSIGNA.md) y [guía para demostrar cada requisito](GUIA.md).
+- [Informe visual](EVIDENCIAS.pdf) y [resultados de las pruebas](pruebas/RESULTADOS.md).
+- [Código Kotlin](app/src/main/java/ar/edu/dai/robotmonitor) y [escenarios originales](escenarios).
 
 ## Fuentes de datos
 
@@ -31,12 +24,6 @@ No se agregaron dependencias directas nuevas. OkHttp y Gson se utilizan a travé
 - **GET alternativo local:** mismo contrato `OperatorApi`, respuesta local controlada a `/users/1`. Permite probar el caso sin Internet. El origen se muestra explícitamente al obtener una respuesta; no hay fallback automático que oculte un error real. Los contadores GET/POST de flota no incluyen las consultas de directorio.
 
 El GET público es complementario; las cuatro consignas se pueden resolver íntegramente sin conexión después del build. Si la red del aula falla, configurar `operatorSource` en `MOCK`. Las dependencias deben estar cacheadas por separado de la conectividad en ejecución.
-
-## Código inicial
-
-`MainActivity.kt` concentra el estado y las consultas: esta deficiencia es deliberada. `local/RobotDatabase.kt` contiene la Entity, DAO y Database sin integración. `remote/` contiene interfaces y clientes Retrofit. `mock/` proporciona los escenarios de laboratorio, que no deben alterarse para simular resultados correctos. No existe panel de escenarios: se configura por JSON. La tarea se describe en `CONSIGNA.md`.
-
-El estado crítico, el filtrado, la persistencia, el aislamiento de capas y las reglas de operación son trabajo del estudiante. No se proporciona una solución.
 
 ## Configurar el mock sin interfaz de pruebas
 
@@ -51,4 +38,3 @@ El archivo por defecto es `app/src/main/assets/mock_config.json`. Para cambiarlo
 ```
 
 `fetchMode`: NORMAL, LOW_BATTERY, RECOVERED, THRESHOLD, WORKING, EMPTY, HTTP_ERROR, TIMEOUT, STALE o CUSTOM. `operationMode`: ACCEPTED, REJECTED, TIMEOUT. `operatorSource`: PUBLIC o MOCK. Los valores son sensibles a mayúsculas. En CUSTOM, `robots` es una lista de objetos con `id`, `name`, `sector`, `battery`, `status`, `ageSeconds`; ver `escenarios/custom.json`. `ageSeconds` es relativo al momento de la consulta, no un timestamp absoluto. Los datos inválidos producen un error, nunca se reemplazan silenciosamente por el escenario normal. Los presets conservan las flotas de los exámenes.
-

@@ -1,0 +1,5 @@
+ar.edu.dai.robotmonitor.MonitorEmulatorTest:.........
+
+Time: 119.311
+
+OK (9 tests)
